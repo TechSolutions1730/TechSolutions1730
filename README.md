@@ -12,8 +12,8 @@ Lahore, Pakistan · serving Pakistan, the UK, Saudi Arabia and the UAE
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TechSolutions1730&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=6b7280&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechSolutions1730&layout=compact&theme=transparent&hide_border=true&title_color=2563eb&text_color=6b7280" alt="Top languages" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=TechSolutions1730&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=6b7280&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TechSolutions1730&layout=compact&theme=transparent&hide_border=true&title_color=2563eb&text_color=6b7280" alt="Top languages" />
 
 </div>
 
